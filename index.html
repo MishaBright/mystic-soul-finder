@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>✨ Мистический Поиск Души ✨</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Crimson+Text:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Анимированный фон созвездий -->
+    <div class="constellation-bg">
+        <div class="star"></div>
+        <div class="star"></div>
+        <div class="star"></div>
+        <div class="star"></div>
+        <div class="star"></div>
+        <div class="star"></div>
+        <div class="star"></div>
+        <div class="star"></div>
+        <div class="star"></div>
+        <div class="star"></div>
+        <div class="star"></div>
+        <div class="star"></div>
+        <div class="star"></div>
+        <div class="star"></div>
+        <div class="star"></div>
+    </div>
+
+    <!-- Плавающие магические сферы -->
+    <div class="magic-orbs">
+        <div class="orb orb-1"></div>
+        <div class="orb orb-2"></div>
+        <div class="orb orb-3"></div>
+        <div class="orb orb-4"></div>
+        <div class="orb orb-5"></div>
+    </div>
+
+    <!-- Магические частицы -->
+    <div class="particles">
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+    </div>
+
+    <div class="container">
+        <main class="oracle-container">
+            <!-- Main Form -->
+            <div id="main-form" class="oracle-section">
+                <h1 class="oracle-title">✨ Мистический Поиск Души ✨</h1>
+                <p class="oracle-subtitle">Раскройте тайны своего сердца через древнюю магию звезд и получите детальное предсказание о своей второй половинке</p>
+                
+                <div class="form-container">
+                    <form id="oracle-form" class="oracle-form">
+                        <div class="form-group">
+                            <label for="name" class="oracle-label">🌙 Ваше имя</label>
+                            <input type="text" id="name" name="name" class="oracle-input" placeholder="Введите свое имя..." required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="birthdate" class="oracle-label">⭐ Дата рождения</label>
+                            <input type="date" id="birthdate" name="birthdate" class="oracle-input" required>
+                        </div>
+                        
+                        <button type="submit" class="oracle-button">
+                            <span class="button-text">🔮 Заглянуть в Мистический Мир 🔮</span>
+                            <div class="button-glow"></div>
+                        </button>
+                    </form>
+                </div>
+            </div>
+
+            <!-- Extended Loading Screen -->
+            <div id="loading-screen" class="oracle-section hidden">
+                <div class="loading-content">
+                    <div class="crystal-ball-container">
+                        <div class="crystal-ball">
+                            <div class="crystal-inner">
+                                <div class="crystal-reflection"></div>
+                                <div class="crystal-core"></div>
+                            </div>
+                        </div>
+                        <div class="crystal-glow"></div>
+                    </div>
+                    
+                    <div class="loading-text">
+                        <h2 id="loading-phrase" class="loading-phrase">Открываем портал в измерение любви...</h2>
+                        <div class="loading-dots">
+                            <span></span>
+                            <span></span>
+                            <span></span>
+                        </div>
+                    </div>
+                    
+                    <div class="magic-circles">
+                        <div class="circle-outer"></div>
+                        <div class="circle-middle"></div>
+                        <div class="circle-inner"></div>
+                        <div class="circle-center"></div>
+                    </div>
+
+                    <div class="progress-bar">
+                        <div class="progress-fill"></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Enhanced Result Screen -->
+            <div id="result-screen" class="oracle-section hidden">
+                <div class="result-content">
+                    <div class="result-header">
+                        <h2 class="result-title">🌟 Астральное Предсказание 🌟</h2>
+                        <div class="result-subtitle">Звезды раскрыли тайну вашей судьбы!</div>
+                    </div>
+                    
+                    <div class="prediction-card">
+                        <div class="card-header">
+                            <h3 id="user-info" class="user-info"></h3>
+                        </div>
+                        
+                        <div class="prediction-grid">
+                            <div class="prediction-item">
+                                <div class="prediction-icon">💕</div>
+                                <div class="prediction-content">
+                                    <span class="prediction-label">Имя второй половинки:</span>
+                                    <span id="partner-name" class="prediction-value"></span>
+                                </div>
+                            </div>
+                            
+                            <div class="prediction-item">
+                                <div class="prediction-icon">👁️</div>
+                                <div class="prediction-content">
+                                    <span class="prediction-label">Внешность:</span>
+                                    <span id="appearance" class="prediction-value"></span>
+                                </div>
+                            </div>
+                            
+                            <div class="prediction-item">
+                                <div class="prediction-icon">🎨</div>
+                                <div class="prediction-content">
+                                    <span class="prediction-label">Хобби и интересы:</span>
+                                    <span id="hobbies" class="prediction-value"></span>
+                                </div>
+                            </div>
+                            
+                            <div class="prediction-item">
+                                <div class="prediction-icon">💫</div>
+                                <div class="prediction-content">
+                                    <span class="prediction-label">Характер:</span>
+                                    <span id="personality" class="prediction-value"></span>
+                                </div>
+                            </div>
+                            
+                            <div class="prediction-item">
+                                <div class="prediction-icon">📍</div>
+                                <div class="prediction-content">
+                                    <span class="prediction-label">Место знакомства:</span>
+                                    <span id="meeting-place" class="prediction-value"></span>
+                                </div>
+                            </div>
+                            
+                            <div class="prediction-item">
+                                <div class="prediction-icon">📅</div>
+                                <div class="prediction-content">
+                                    <span class="prediction-label">Точная дата встречи:</span>
+                                    <span id="meeting-date" class="prediction-value"></span>
+                                </div>
+                            </div>
+                            
+                            <div class="prediction-item">
+                                <div class="prediction-icon">🔮</div>
+                                <div class="prediction-content">
+                                    <span class="prediction-label">Особый знак судьбы:</span>
+                                    <span id="magic-sign" class="prediction-value"></span>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="magical-message">
+                            ✨ Звезды говорят: эта встреча станет поворотным моментом в вашей жизни! ✨
+                        </div>
+                    </div>
+                    
+                    <button id="restart-button" class="oracle-button oracle-button--secondary">
+                        🌙 Спросить у звезд еще раз 🌙
+                    </button>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
